@@ -1,0 +1,1127 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- SEO -->
+<title>Cennetta — Independent Media Studio in İstanbul</title>
+<meta name="description" content="Cennetta — İstanbul merkezli bağımsız medya stüdyosu. Sağlık, estetik ve yaşam tarzı markaları için performans kampanyaları, video ve içerik üretimi.">
+<meta name="keywords" content="media studio, performance marketing, creative production, brand identity, video, motion design, istanbul, meta ads, healthcare marketing">
+<meta name="author" content="Cennetta Studio">
+<link rel="canonical" href="https://cennetta.studio/tr/">
+
+<!-- Open Graph / Social -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cennetta — Independent Media Studio in İstanbul">
+<meta property="og:description" content="Performance marketing, motion design, brand work. We make stuff that moves people.">
+<meta property="og:url" content="https://cennetta.studio/tr/">
+<meta property="og:image" content="https://cennetta.studio/media/og-image.jpg">
+<meta property="og:site_name" content="Cennetta">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cennetta — Independent Media Studio">
+<meta name="twitter:description" content="Performance marketing, motion design, brand work.">
+
+<!-- Schema.org JSON-LD -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Cennetta",
+  "alternateName": "Cennetta Studio",
+  "url": "https://cennetta.studio/tr/",
+  "logo": "https://cennetta.studio/media/logo.png",
+  "description": "Independent media studio in Istanbul. Performance marketing, motion design, brand work.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Istanbul",
+    "addressCountry": "TR"
+  },
+  "email": "hello@cennetta.studio",
+  "sameAs": [
+    "https://www.instagram.com/cennettamedya/",
+    "https://www.behance.net/cennetta",
+    "https://www.linkedin.com/company/cennetta"
+  ],
+  "foundingDate": "2024"
+}
+</script>
+
+<!-- Icons -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='40' fill='%23e35a3c'/%3E%3C/svg%3E">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=DM+Serif+Display:ital@0;1&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="../assets/styles.css">
+
+<style>
+/* ============================================
+   INDEX PAGE — Editorial magazine layout
+   ============================================ */
+
+/* HERO — asymmetric editorial */
+.hero {
+  position: relative;
+  padding: 5rem 2.5rem 4rem;
+  max-width: 1700px;
+  margin: 0 auto;
+}
+.hero-top {
+  display: grid;
+  grid-template-columns: 1.4fr 0.9fr;
+  gap: 3.5rem;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+.hero-mega {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 0.92;
+  color: var(--ink);
+  font-size: 88px;
+  font-size: clamp(52px, 8vw, 120px);
+}
+.hero-mega .l1 { display: block; }
+.hero-mega .l2 {
+  display: block;
+  margin-left: clamp(1.5rem, 6vw, 5rem);
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 0.98;
+}
+.hero-mega .l2 .red { color: var(--terracotta); }
+.hero-mega .l3 {
+  display: flex;
+  align-items: baseline;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+.hero-stat {
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 400;
+  font-size: 13px;
+  letter-spacing: 0.2em;
+  color: var(--mute);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding-left: 1rem;
+  border-left: 2px solid var(--terracotta);
+  line-height: 1.5;
+  white-space: nowrap;
+}
+.hero-stat .num {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+/* Hero actions */
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2.5rem;
+  flex-wrap: wrap;
+}
+
+/* Hero live showreel panel */
+.hero-reel {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+.hero-reel-frame {
+  position: relative;
+  aspect-ratio: 9/16;
+  border-radius: 24px;
+  overflow: hidden;
+  background: var(--ink);
+  box-shadow: 0 30px 80px rgba(26,26,26,0.28);
+  max-height: 560px;
+  margin: 0 auto;
+  width: 100%;
+}
+.hero-reel-frame video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+.hero-reel-ov {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: linear-gradient(180deg, rgba(0,0,0,0.15) 0%, rgba(0,0,0,0.05) 45%, rgba(0,0,0,0.75) 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.5rem;
+}
+.hero-reel-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.hero-reel-pill {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  color: var(--ink);
+  background: var(--cream);
+  padding: 6px 12px;
+  border-radius: 100px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.hero-reel-pill .lv {
+  width: 5px; height: 5px;
+  background: var(--terracotta);
+  border-radius: 50%;
+  animation: pulse 1.8s infinite;
+}
+.hero-reel-live {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  color: var(--cream);
+  background: rgba(227,90,60,0.9);
+  padding: 5px 10px;
+  border-radius: 100px;
+}
+.hero-reel-bot { color: var(--cream); }
+.hero-reel-cap {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 0.25em;
+  color: rgba(240,235,224,0.75);
+  margin-bottom: 4px;
+}
+.hero-reel-title {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+.hero-reel-title .italic {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--terracotta);
+}
+.hero-reel-meta {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  color: var(--mute);
+  line-height: 1.9;
+  text-align: center;
+}
+.hero-reel-meta .red { color: var(--terracotta); }
+.hero-reel-meta strong { color: var(--ink); font-weight: 500; }
+
+/* Hero side meta */
+.hero-side {
+  text-align: right;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  color: var(--mute);
+  line-height: 2;
+  padding-top: 0.5rem;
+}
+.hero-side .red { color: var(--terracotta); }
+.hero-side strong {
+  display: block;
+  color: var(--ink);
+  font-weight: 500;
+  margin-top: 2px;
+}
+
+/* Hero statement */
+.hero-stmt {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--line);
+  align-items: start;
+}
+.hero-stmt-l {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-style: italic;
+  font-size: 23px;
+  font-size: clamp(20px, 2vw, 26px);
+  line-height: 1.45;
+  color: var(--ink);
+  max-width: 560px;
+}
+.hero-stmt-l .red {
+  color: var(--terracotta);
+  font-style: italic;
+}
+.hero-stmt-l strong {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+.hero-stmt-r {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  align-items: flex-end;
+}
+
+/* ============================================
+   MARQUEE — minimal, sliding services
+   ============================================ */
+.mq {
+  background: var(--ink);
+  color: var(--cream);
+  padding: 1.5rem 0;
+  overflow: hidden;
+  margin: 0;
+}
+.mq-tr {
+  display: flex;
+  gap: 4rem;
+  animation: scrl 28s linear infinite;
+  white-space: nowrap;
+  align-items: center;
+}
+@keyframes scrl {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.mq-it {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 28px;
+  letter-spacing: -0.02em;
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+}
+.mq-it .italic {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--terracotta);
+}
+.mq-it .star {
+  color: var(--terracotta);
+  font-size: 22px;
+}
+
+/* ============================================
+   REEL TEASER — large video showcase
+   ============================================ */
+.reel-teaser {
+  padding: 6rem 2.5rem;
+  max-width: 1700px;
+  margin: 0 auto;
+  position: relative;
+}
+.reel-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+.reel-card {
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+  background: var(--ink);
+  cursor: pointer;
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  aspect-ratio: 9/16;
+}
+.reel-card:hover { transform: translateY(-6px); }
+.reel-card video {
+  position: absolute;
+  inset: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+.reel-card .ov {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: linear-gradient(180deg, rgba(0,0,0,0.05) 0%, rgba(0,0,0,0.7) 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.75rem;
+}
+.reel-pill {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  color: var(--ink);
+  background: var(--cream);
+  padding: 6px 12px;
+  border-radius: 100px;
+  align-self: flex-start;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.reel-pill .lv {
+  width: 5px; height: 5px;
+  background: var(--terracotta);
+  border-radius: 50%;
+  animation: pulse 1.8s infinite;
+}
+.reel-info { color: var(--cream); }
+.reel-info .nm {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 30px;
+  font-size: clamp(24px, 2.5vw, 36px);
+  letter-spacing: -0.03em;
+  line-height: 0.95;
+  margin-bottom: 6px;
+}
+.reel-info .nm .italic {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--terracotta);
+}
+.reel-info .ct {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  color: rgba(240,235,224,0.85);
+}
+.reel-time {
+  position: absolute;
+  top: 1.75rem;
+  right: 1.75rem;
+  z-index: 3;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  color: var(--cream);
+  background: rgba(0,0,0,0.45);
+  padding: 4px 8px;
+  border-radius: 4px;
+  backdrop-filter: blur(10px);
+}
+
+/* ============================================
+   WORK PREVIEW — card grid
+   ============================================ */
+.work-preview {
+  padding: 6rem 2.5rem;
+  max-width: 1700px;
+  margin: 0 auto;
+}
+.work-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+}
+.wcard {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--ink);
+  aspect-ratio: 4/5;
+  cursor: pointer;
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.wcard-tall {
+  aspect-ratio: 4/5;
+}
+.wcard:hover { transform: translateY(-6px); }
+.wcard-media {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  transition: transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 0;
+}
+.wcard:hover .wcard-media { transform: scale(1.05); }
+.wcard-media video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.wcard-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(145deg, #232323 0%, #1a1a1a 100%);
+}
+.wcard-ph-mark {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 56px;
+  letter-spacing: -0.04em;
+  color: rgba(240,235,224,0.22);
+}
+.wcard-ov {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: linear-gradient(180deg, rgba(0,0,0,0.15) 0%, rgba(0,0,0,0.05) 40%, rgba(0,0,0,0.78) 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.5rem;
+}
+.wcard-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.wcard-tag {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  padding: 5px 10px;
+  background: var(--cream);
+  color: var(--ink);
+  border-radius: 100px;
+}
+.wcard-tag.red { background: var(--terracotta); color: var(--cream); }
+.wcard-idx {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  color: var(--cream);
+  opacity: 0.85;
+}
+.wcard-bot { color: var(--cream); }
+.wcard-name {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  margin-bottom: 6px;
+}
+.wcard-tall .wcard-name { font-size: 30px; }
+.wcard-name .italic {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--terracotta);
+}
+.wcard-cat {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 0.18em;
+  color: rgba(240,235,224,0.82);
+}
+
+/* ============================================
+   STATS BAR — minimal numerical highlight
+   ============================================ */
+.stats {
+  background: var(--ink);
+  color: var(--cream);
+  padding: 5rem 2.5rem;
+}
+.stats-grid {
+  max-width: 1700px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+}
+.stat::before {
+  content: '';
+  width: 32px;
+  height: 2px;
+  background: var(--terracotta);
+}
+.stat-num {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 72px;
+  font-size: clamp(56px, 6vw, 88px);
+  letter-spacing: -0.04em;
+  line-height: 0.9;
+  color: var(--cream);
+}
+.stat-num .plus, .stat-num .pct {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--terracotta);
+}
+.stat-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  color: rgba(240,235,224,0.7);
+}
+
+/* ============================================
+   CLIENTS — logos grid
+   ============================================ */
+.clients {
+  padding: 6rem 2.5rem;
+  max-width: 1700px;
+  margin: 0 auto;
+}
+.cl-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  align-items: stretch;
+}
+.cl-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2.25rem 1.5rem;
+  min-height: 130px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+.cl-cell:hover {
+  background: var(--ink);
+  border-color: var(--ink);
+  transform: translateY(-4px);
+}
+.cl-cell img {
+  max-height: 56px;
+  max-width: 160px;
+  width: auto;
+  height: auto;
+  filter: grayscale(100%) brightness(0.45);
+  transition: filter 0.3s;
+}
+.cl-cell:hover img { filter: brightness(1.5) invert(0.85); }
+.cl-cell.text {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  font-size: 22px;
+  color: var(--mute);
+}
+.cl-cell.text:hover { color: var(--cream); }
+.cl-cell.text.italic {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+}
+
+/* ============================================
+   CTA SECTION
+   ============================================ */
+.cta {
+  padding: 8rem 2.5rem;
+  max-width: 1700px;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+}
+.cta-eb {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.3em;
+  color: var(--terracotta);
+  margin-bottom: 2.5rem;
+}
+.cta-mega {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 96px;
+  font-size: clamp(64px, 9vw, 132px);
+  letter-spacing: -0.05em;
+  line-height: 0.92;
+  color: var(--ink);
+}
+.cta-mega .italic {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--terracotta);
+  letter-spacing: -0.04em;
+}
+.cta-sub {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-style: italic;
+  font-size: 22px;
+  font-size: clamp(20px, 2vw, 26px);
+  color: var(--mute);
+  margin: 2.5rem auto 3rem;
+  max-width: 640px;
+  line-height: 1.4;
+}
+.cta-act {
+  display: flex;
+  gap: 1.25rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.cta-mail {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  font-size: clamp(18px, 1.6vw, 22px);
+  letter-spacing: -0.02em;
+  padding: 18px 32px;
+  background: var(--ink);
+  color: var(--cream);
+  border-radius: 100px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  transition: all 0.4s;
+}
+.cta-mail:hover {
+  background: var(--terracotta);
+  transform: translateY(-3px);
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 1024px) {
+  .hero-top { grid-template-columns: 1fr; gap: 3rem; }
+  .hero-reel-frame { max-height: 480px; max-width: 340px; }
+  .reel-grid { grid-template-columns: 1fr 1fr; }
+  .work-cards { grid-template-columns: 1fr 1fr; }
+  .stats-grid { grid-template-columns: 1fr 1fr; }
+  .cl-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 720px) {
+  .hero { padding: 3rem 1.25rem; }
+  .reel-teaser, .work-preview, .clients, .cta { padding: 4rem 1.25rem; }
+  .stats { padding: 4rem 1.25rem; }
+  .stats-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .hero-mega .l2 { margin-left: 1rem; }
+  .hero-actions { flex-direction: column; }
+  .hero-actions .btn { width: 100%; justify-content: space-between; }
+  .reel-grid { grid-template-columns: 1fr; }
+  .work-cards { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- ============== NAV ============== -->
+<nav class="nav">
+  <a href="index.html" class="nav-brand"><span class="dot"></span>Cennetta</a>
+  <div class="nav-links">
+    <a href="work.html" data-nav="work">İşler</a>
+    <a href="reel.html" data-nav="reel">Reel</a>
+    <a href="studio.html" data-nav="studio">Stüdyo</a>
+    <a href="blog.html" data-nav="blog">Blog</a>
+    <a href="contact.html" data-nav="contact">İletişim</a>
+  </div>
+  <div class="nav-right">
+    <a href="../index.html" class="lang">EN</a>
+    <a href="contact.html" class="nav-cta"><span class="live"></span> 2026 Müsait</a>
+  </div>
+</nav>
+
+<!-- ============== HERO ============== -->
+<section class="hero">
+  <div class="hero-top">
+    <div>
+      <div class="eyebrow" style="margin-bottom: 3.5rem;">
+        <span class="dot"></span>
+        <span>BAĞIMSIZ MEDYA STÜDYOSU</span>
+        <span class="line"></span>
+        <span class="lbl">İSTANBUL · 2024</span>
+      </div>
+      
+      <div class="hero-mega">
+        <span class="l1">İz bırakan</span>
+        <span class="l2">işler <span class="red">üretiriz</span></span>
+        <span class="l3">biz.
+          <span class="hero-stat">
+            <span class="num">200+</span>
+            <span>kampanya<br>yayınlandı</span>
+          </span>
+        </span>
+      </div>
+
+      <div class="hero-stmt-l" style="margin-top: 3rem; max-width: 620px;">
+        İstanbul merkezli bağımsız bir medya stüdyosu. <strong>Sağlık</strong>, estetik ve yaşam tarzı markalarıyla çalışıyor; <span class="red">performans getiren kampanyalar</span> ve fark edilen içerikler üretiyoruz.
+      </div>
+
+      <div class="hero-actions">
+        <a href="reel.html" class="btn">Reel'i İzle <span class="arr">▶</span></a>
+        <a href="work.html" class="btn light">Seçili İşler <span class="arr">→</span></a>
+      </div>
+    </div>
+
+    <!-- Live showreel panel -->
+    <div class="hero-reel">
+      <div class="hero-reel-frame">
+        <video autoplay loop muted playsinline preload="metadata" poster="../media/dr-hakan_poster.webp">
+          <source src="../media/dr-hakan.mp4" type="video/mp4">
+        </video>
+        <div class="hero-reel-ov">
+          <div class="hero-reel-top">
+            <span class="hero-reel-pill"><span class="lv"></span>SHOWREEL</span>
+            <span class="hero-reel-live">● LIVE</span>
+          </div>
+          <div class="hero-reel-bot">
+            <div class="hero-reel-cap">Şu an oynuyor</div>
+            <div class="hero-reel-title">Sağlık <span class="italic">kampanyaları</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-reel-meta">
+        <div><span class="red">●</span> Projelere açığız</div>
+        <div><strong>İstanbul × Dünya geneli</strong></div>
+        <div>Sağlık · Estetik · Yaşam Tarzı</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== MARQUEE ============== -->
+<div class="mq">
+  <div class="mq-tr">
+    <span class="mq-it">Performance <span class="star">★</span></span>
+    <span class="mq-it"><span class="italic">creative</span> production <span class="star">★</span></span>
+    <span class="mq-it">Motion <span class="star">★</span></span>
+    <span class="mq-it"><span class="italic">brand</span> identity <span class="star">★</span></span>
+    <span class="mq-it">Meta Ads <span class="star">★</span></span>
+    <span class="mq-it"><span class="italic">video</span> reels <span class="star">★</span></span>
+    <span class="mq-it">Performance <span class="star">★</span></span>
+    <span class="mq-it"><span class="italic">creative</span> production <span class="star">★</span></span>
+    <span class="mq-it">Motion <span class="star">★</span></span>
+    <span class="mq-it"><span class="italic">brand</span> identity <span class="star">★</span></span>
+  </div>
+</div>
+
+<!-- ============== REEL TEASER ============== -->
+<section class="reel-teaser reveal">
+  <div class="sh">
+    <div class="sh-num">— 01 / VIDEO WORK</div>
+    <div class="sh-title"><span class="italic">Reel</span> vitrini<br>showcase</div>
+    <div class="sh-meta">
+      <div>50+ CAMPAIGNS</div>
+      <div><span class="red">●</span> 12 BRANDS · 4 MARKETS</div>
+      <a href="reel.html" style="color: var(--terracotta); text-decoration: underline;">TÜMÜNÜ GÖR →</a>
+    </div>
+  </div>
+
+  <div class="reel-grid">
+    <a href="work/health-in-globe.html" class="reel-card">
+      <video autoplay loop muted playsinline preload="metadata" poster="../media/dr-fikret-beyaz_poster.webp">
+        <source src="../media/dr-fikret-beyaz.mp4" type="video/mp4">
+      </video>
+      <span class="reel-time">0:05</span>
+      <div class="ov">
+        <span class="reel-pill"><span class="lv"></span>YENİ</span>
+        <div class="reel-info">
+          <div class="nm">Health in <span class="italic">Globe</span></div>
+          <div class="ct">META REEL · ESTETİK CERRAHİ</div>
+        </div>
+      </div>
+    </a>
+
+    <a href="work/tattoo.html" class="reel-card">
+      <video autoplay loop muted playsinline preload="metadata" poster="../media/hako_poster.webp">
+        <source src="../media/hako.mp4" type="video/mp4">
+      </video>
+      <span class="reel-time">0:05</span>
+      <div class="ov">
+        <span class="reel-pill">EDİTORYAL</span>
+        <div class="reel-info">
+          <div class="nm">Tattoo <span class="italic">chronicles</span></div>
+          <div class="ct">BELGESEL SERİSİ</div>
+        </div>
+      </div>
+    </a>
+
+    <a href="work.html" class="reel-card">
+      <video autoplay loop muted playsinline preload="metadata" poster="../media/gozde-dental_poster.webp">
+        <source src="../media/gozde-dental.mp4" type="video/mp4">
+      </video>
+      <span class="reel-time">0:05</span>
+      <div class="ov">
+        <span class="reel-pill red">TANITIM</span>
+        <div class="reel-info">
+          <div class="nm">Gözde <span class="italic">Hospital</span></div>
+          <div class="ct">VİDEO · SAĞLIK</div>
+        </div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- ============== WORK PREVIEW ============== -->
+<section class="work-preview reveal">
+  <div class="sh">
+    <div class="sh-num">— 02 / SEÇİLİ İŞLER</div>
+    <div class="sh-title">Son <span class="italic">işler</span></div>
+    <div class="sh-meta">
+      <div>2024 <span class="red">→</span> 2026</div>
+      <div>8 ÖNE ÇIKAN MARKA</div>
+      <a href="work.html" style="color: var(--terracotta); text-decoration: underline;">TÜMÜNÜ GÖR →</a>
+    </div>
+  </div>
+
+  <div class="work-cards">
+    <a href="work/health-in-globe.html" class="wcard wcard-tall">
+      <div class="wcard-media">
+        <video autoplay loop muted playsinline preload="none" poster="../media/ortopedi-ai_poster.webp">
+          <source src="../media/ortopedi-ai.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="wcard-ov">
+        <div class="wcard-top">
+          <span class="wcard-tag red">ÖNE ÇIKAN</span>
+          <span class="wcard-idx">01</span>
+        </div>
+        <div class="wcard-bot">
+          <div class="wcard-name">Health in <span class="italic">Globe</span></div>
+          <div class="wcard-cat">SAĞLIK · META REKLAM · ÇOK PAZARLI</div>
+        </div>
+      </div>
+    </a>
+
+    <a href="work.html" class="wcard">
+      <div class="wcard-media">
+        <video autoplay loop muted playsinline preload="none" poster="../media/em-fit_poster.webp">
+          <source src="../media/em-fit.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="wcard-ov">
+        <div class="wcard-top">
+          <span class="wcard-tag">FİTNESS</span>
+          <span class="wcard-idx">02</span>
+        </div>
+        <div class="wcard-bot">
+          <div class="wcard-name">E&M <span class="italic">Fit Studio</span></div>
+          <div class="wcard-cat">SOSYAL · İÇERİK</div>
+        </div>
+      </div>
+    </a>
+
+    <a href="work.html" class="wcard">
+      <div class="wcard-media">
+        <video autoplay loop muted playsinline preload="none" poster="../media/gozde-dental_poster.webp">
+          <source src="../media/gozde-dental.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="wcard-ov">
+        <div class="wcard-top">
+          <span class="wcard-tag">SAĞLIK</span>
+          <span class="wcard-idx">03</span>
+        </div>
+        <div class="wcard-bot">
+          <div class="wcard-name">Gözde <span class="italic">Int. Hospital</span></div>
+          <div class="wcard-cat">VİDEO · TANITIM</div>
+        </div>
+      </div>
+    </a>
+
+    <a href="work.html" class="wcard">
+      <div class="wcard-media">
+        <video autoplay loop muted playsinline preload="none" poster="../media/health-dent_poster.webp">
+          <source src="../media/health-dent.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="wcard-ov">
+        <div class="wcard-top">
+          <span class="wcard-tag">DİŞ</span>
+          <span class="wcard-idx">04</span>
+        </div>
+        <div class="wcard-bot">
+          <div class="wcard-name">Health in <span class="italic">Dent</span></div>
+          <div class="wcard-cat">SAĞLIK · SOSYAL</div>
+        </div>
+      </div>
+    </a>
+
+    <a href="work/tattoo.html" class="wcard wcard-tall">
+      <div class="wcard-media">
+        <video autoplay loop muted playsinline preload="none" poster="../media/piercing_poster.webp">
+          <source src="../media/piercing.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="wcard-ov">
+        <div class="wcard-top">
+          <span class="wcard-tag">EDİTORYAL</span>
+          <span class="wcard-idx">05</span>
+        </div>
+        <div class="wcard-bot">
+          <div class="wcard-name">Tattoo <span class="italic">chronicles</span></div>
+          <div class="wcard-cat">BELGESEL · YÖNETİM</div>
+        </div>
+      </div>
+    </a>
+
+    <a href="work/doruklara.html" class="wcard">
+      <div class="wcard-media" style="background-image: url('../media/doruklara.webp');"></div>
+      <div class="wcard-ov">
+        <div class="wcard-top">
+          <span class="wcard-tag">SPOR</span>
+          <span class="wcard-idx">06</span>
+        </div>
+        <div class="wcard-bot">
+          <div class="wcard-name">Doruklara <span class="italic">× FB</span></div>
+          <div class="wcard-cat">LİSANSLI · E-TİCARET</div>
+        </div>
+      </div>
+    </a>
+
+    <a href="work.html" class="wcard">
+      <div class="wcard-media" style="background-image: url('../media/yemeksepeti.webp'); background-position: top center;"></div>
+      <div class="wcard-ov">
+        <div class="wcard-top">
+          <span class="wcard-tag">TESLİMAT</span>
+          <span class="wcard-idx">07</span>
+        </div>
+        <div class="wcard-bot">
+          <div class="wcard-name"><span class="italic">Yemeksepeti</span></div>
+          <div class="wcard-cat">GRAFİK · İÇERİK</div>
+        </div>
+      </div>
+    </a>
+
+    <a href="work/mayruk.html" class="wcard">
+      <div class="wcard-media" style="background-image: url('../media/mayruk.webp');"></div>
+      <div class="wcard-ov">
+        <div class="wcard-top">
+          <span class="wcard-tag">PARFÜM</span>
+          <span class="wcard-idx">08</span>
+        </div>
+        <div class="wcard-bot">
+          <div class="wcard-name"><span class="italic">Yıldırım Mayruk</span></div>
+          <div class="wcard-cat">MODA · KAMPANYA</div>
+        </div>
+      </div>
+    </a>
+  </div>
+</section>
+</section>
+
+<!-- ============== STATS ============== -->
+<section class="stats reveal">
+  <div class="stats-grid">
+    <div class="stat">
+      <div class="stat-num">5<span class="plus">+</span></div>
+      <div class="stat-label">YIL DENEYİM</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">12<span class="plus">+</span></div>
+      <div class="stat-label">MARKA İNŞA EDİLDİ</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">200<span class="plus">+</span></div>
+      <div class="stat-label">KAMPANYA YAYINLANDI</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">4<span class="plus">+</span></div>
+      <div class="stat-label">AKTİF PAZAR</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== CLIENTS ============== -->
+<section class="clients reveal">
+  <div class="sh">
+    <div class="sh-num">— 03 / GÜVENENLER</div>
+    <div class="sh-title"><span class="italic">Markalarımız</span></div>
+    <div class="sh-meta">
+      <div>SAĞLIK <span class="red">×</span> YAŞAM TARZI</div>
+      <div>MODA <span class="red">×</span> SPOR</div>
+    </div>
+  </div>
+  <div class="cl-grid">
+    <div class="cl-cell text">Health in <span class="italic">Globe</span></div>
+    <div class="cl-cell text">E&amp;M <span class="italic" style="color:var(--terracotta)">Fit</span></div>
+    <div class="cl-cell text">Gözde <span class="italic">Hospital</span></div>
+    <div class="cl-cell text">Health in <span class="italic">Dent</span></div>
+    <div class="cl-cell text italic">Tattoo Chronicles</div>
+    <div class="cl-cell text">DORUKLARA</div>
+    <div class="cl-cell text">Yemeksepeti</div>
+    <div class="cl-cell text italic">Yıldırım Mayruk</div>
+    <div class="cl-cell text">United <span class="italic">Oceans</span></div>
+  </div>
+</section>
+
+<!-- ============== CTA ============== -->
+<section class="cta reveal">
+  <div class="cta-eb">— İLETİŞİME GEÇ</div>
+  <div class="cta-mega">
+    Birlikte<br>
+    <span class="italic">güzel bir şey</span> yapalım.
+  </div>
+  <div class="cta-sub">Bir projen mi var, yoksa sadece merhaba mı demek istiyorsun? Her ikisi de olur.</div>
+  <div class="cta-act">
+    <a href="mailto:hello@cennetta.studio" class="cta-mail">
+      hello@cennetta.studio <span>↗</span>
+    </a>
+  </div>
+</section>
+
+<!-- ============== FOOTER ============== -->
+<footer class="ft">
+  <div class="ft-grid">
+    <div>
+      <div class="ft-brand">cennetta<span class="dot">.</span></div>
+      <div class="ft-tag">Markalar, kampanyalar ve performans getiren içerikler üreten bağımsız bir medya stüdyosu. İstanbul merkezli, her yerde çalışıyoruz.</div>
+    </div>
+    <div class="ft-col">
+      <h5>SİTE HARİTASI</h5>
+      <ul>
+        <li><a href="work.html">İşler</a></li>
+        <li><a href="reel.html">Reel</a></li>
+        <li><a href="studio.html">Stüdyo</a></li>
+        <li><a href="contact.html">İletişim</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h5>SOSYAL</h5>
+      <ul>
+        <li><a href="https://www.instagram.com/cennettamedya/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="#">Behance</a></li>
+        <li><a href="#">LinkedIn</a></li>
+        <li><a href="#">YouTube</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h5>İLETİŞİM</h5>
+      <ul>
+        <li><a href="mailto:hello@cennetta.studio">hello@cennetta.studio</a></li>
+        <li>İSTANBUL, TR</li>
+      </ul>
+    </div>
+  </div>
+  <div class="ft-bot">
+    <div>© 2026 CENNETTA STUDIO <span class="red">×</span> ALL RIGHTS RESERVED</div>
+    <div>İSTANBUL'DA <span class="red">●</span> İLE YAPILDI</div>
+  </div>
+</footer>
+
+<script src="../assets/script.js"></script>
+</body>
+</html>

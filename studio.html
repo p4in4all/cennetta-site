@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Studio — About Cennetta</title>
+<meta name="description" content="Cennetta is a small, independent media studio in Istanbul. Performance-driven creative for ambitious brands. Direct collaboration, fast turnarounds.">
+<link rel="canonical" href="https://cennetta.studio/studio.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Studio — About Cennetta">
+<meta property="og:description" content="An independent media studio in Istanbul. Our process, philosophy, and approach.">
+<meta property="og:url" content="https://cennetta.studio/studio.html">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='40' fill='%23e35a3c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=DM+Serif+Display:ital@0;1&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+
+<style>
+.page-hero {
+  padding: 5rem 2.5rem 3rem;
+  max-width: 1700px;
+  margin: 0 auto;
+}
+.page-mega {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 0.92;
+  font-size: 102px;
+  font-size: clamp(60px, 10vw, 144px);
+  color: var(--ink);
+  margin: 2rem 0;
+}
+.page-mega .italic {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  color: var(--terracotta);
+}
+
+/* Manifesto */
+.manifesto {
+  padding: 4rem 2.5rem;
+  max-width: 1700px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6rem;
+  align-items: start;
+  border-top: 1px solid var(--line);
+}
+.manifesto-l {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-style: italic;
+  font-size: 30px;
+  font-size: clamp(24px, 2.4vw, 36px);
+  line-height: 1.4;
+  color: var(--ink);
+}
+.manifesto-l p { margin-bottom: 1.5rem; }
+.manifesto-l p:last-child { margin-bottom: 0; }
+.manifesto-l em { color: var(--terracotta); }
+.manifesto-l strong {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+.manifesto-r {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+.principle {
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--line);
+}
+.principle:last-child { border-bottom: none; }
+.principle .num {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.25em;
+  color: var(--terracotta);
+  margin-bottom: 0.5rem;
+}
+.principle h4 {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: -0.02em;
+  margin-bottom: 8px;
+}
+.principle p {
+  font-size: 15px;
+  color: var(--mute);
+  line-height: 1.5;
+}
+
+/* Process */
+.process {
+  background: var(--ink);
+  color: var(--cream);
+  padding: 6rem 2.5rem;
+}
+.process-inner {
+  max-width: 1700px;
+  margin: 0 auto;
+}
+.process .sh-title { color: var(--cream); }
+.process .sh { border-color: rgba(240,235,224,0.15); }
+.process .sh-meta { color: rgba(240,235,224,0.5); }
+.process-steps {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 2rem;
+}
+.process-step {
+  padding: 2rem;
+  border-radius: 20px;
+  background: rgba(240,235,224,0.05);
+  transition: all 0.3s;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  min-height: 280px;
+  justify-content: space-between;
+}
+.process-step:hover { background: var(--terracotta); transform: translateY(-4px); }
+.process-step .num {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 72px;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  color: var(--terracotta);
+}
+.process-step:hover .num { color: var(--cream); }
+.process-step h4 {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 26px;
+  letter-spacing: -0.03em;
+  margin-bottom: 8px;
+}
+.process-step h4 .italic {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+}
+.process-step p {
+  font-size: 14px;
+  color: rgba(240,235,224,0.7);
+  line-height: 1.5;
+}
+.process-step:hover p { color: rgba(240,235,224,0.9); }
+
+/* Services */
+.services {
+  padding: 6rem 2.5rem;
+  max-width: 1700px;
+  margin: 0 auto;
+}
+.svc-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1.5rem;
+}
+.svc-tile {
+  padding: 2.5rem 2rem;
+  border: 1px solid var(--ink);
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.4s;
+  min-height: 280px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.svc-tile:hover { background: var(--ink); color: var(--cream); transform: translateY(-4px); }
+.svc-tile:hover .stl-num { color: var(--cream); }
+.svc-tile:hover .stl-arr { color: var(--terracotta); transform: translate(8px, -8px); }
+.svc-tile:hover .stl-desc { color: rgba(240,235,224,0.85); }
+.stl-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.stl-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.25em;
+  color: var(--terracotta);
+}
+.stl-arr {
+  font-size: 24px;
+  color: var(--mute);
+  transition: all 0.4s;
+}
+.stl-name {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+.stl-name .italic {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--terracotta);
+}
+.svc-tile:hover .stl-name .italic { color: var(--cream); }
+.stl-desc {
+  font-size: 14px;
+  color: var(--mute);
+  line-height: 1.55;
+  transition: color 0.4s;
+}
+
+/* Testimonial */
+.tst {
+  background: var(--terracotta);
+  color: var(--cream);
+  padding: 6rem 2.5rem;
+  position: relative;
+  overflow: hidden;
+}
+.tst::before {
+  content: '"';
+  position: absolute;
+  top: 0; left: 2.5rem;
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-style: italic;
+  font-size: 320px;
+  line-height: 1;
+  color: rgba(240,235,224,0.2);
+  user-select: none;
+}
+.tst-cnt {
+  max-width: 1100px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+.tst-eb {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.3em;
+  color: var(--ink);
+  margin-bottom: 2rem;
+}
+.tst-quote {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-style: italic;
+  font-size: 38px;
+  font-size: clamp(28px, 3.5vw, 48px);
+  line-height: 1.3;
+  color: var(--cream);
+  margin-bottom: 2rem;
+}
+.tst-quote em { color: var(--ink); }
+.tst-meta {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(240,235,224,0.3);
+}
+.tst-av {
+  width: 56px; height: 56px;
+  border-radius: 50%;
+  background: var(--ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 22px;
+  color: var(--cream);
+  border: 2px solid var(--cream);
+}
+.tst-name {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+}
+.tst-role {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  color: rgba(240,235,224,0.85);
+}
+
+@media (max-width: 1024px) {
+  .manifesto { grid-template-columns: 1fr; gap: 3rem; }
+  .process-steps { grid-template-columns: 1fr 1fr; }
+  .svc-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 720px) {
+  .page-hero { padding: 3rem 1.25rem 2rem; }
+  .manifesto, .services { padding: 3rem 1.25rem; }
+  .process { padding: 4rem 1.25rem; }
+  .tst { padding: 4rem 1.25rem; }
+  .process-steps, .svc-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="index.html" class="nav-brand"><span class="dot"></span>Cennetta</a>
+  <div class="nav-links">
+    <a href="work.html" data-nav="work">Work</a>
+    <a href="reel.html" data-nav="reel">Reel</a>
+    <a href="studio.html" data-nav="studio">Studio</a>
+    <a href="blog.html" data-nav="blog">Blog</a>
+    <a href="contact.html" data-nav="contact">Contact</a>
+  </div>
+  <div class="nav-right">
+    <a href="tr/studio.html" class="lang">TR</a>
+    <a href="contact.html" class="nav-cta"><span class="live"></span> Available 2026</a>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <div class="eyebrow">
+    <span class="dot"></span>
+    <span>STUDIO</span>
+    <span class="line"></span>
+    <span class="lbl">EST. İSTANBUL · 2024</span>
+  </div>
+  <h1 class="page-mega">
+    A small studio<br>
+    with a <span class="italic">big appetite.</span>
+  </h1>
+</section>
+
+<section class="manifesto reveal">
+  <div class="manifesto-l">
+    <p>Cennetta is a small, independent media studio founded in Istanbul in 2024 — built on a decade of <em>visual storytelling</em> across video, motion design, and brand work.</p>
+    <p>We work with <em>ambitious brands</em> in healthcare, aesthetics, lifestyle, and sports — building campaigns that <strong>perform</strong> and creative that gets noticed. No bloated retainers. No layers of account managers. Direct collaboration, fast turnarounds, and creative that earns its budget back.</p>
+    <p>Great work comes from <em>small, focused teams</em> who care about the work as much as the result.</p>
+  </div>
+  <div class="manifesto-r">
+    <div class="principle">
+      <div class="num">— 01 / PRINCIPLE</div>
+      <h4>Direct collaboration</h4>
+      <p>You work directly with the people doing the work. No middlemen, no chains of command.</p>
+    </div>
+    <div class="principle">
+      <div class="num">— 02 / PRINCIPLE</div>
+      <h4>Fast, honest turnarounds</h4>
+      <p>Quick iterations, weekly check-ins, and no hidden bureaucracy. You always know where things stand.</p>
+    </div>
+    <div class="principle">
+      <div class="num">— 03 / PRINCIPLE</div>
+      <h4>Performance over polish</h4>
+      <p>We optimize for results that move the business — not just creative that wins awards.</p>
+    </div>
+    <div class="principle">
+      <div class="num">— 04 / PRINCIPLE</div>
+      <h4>Built for ambitious brands</h4>
+      <p>If you want incremental, we're not the right fit. We work with brands that want to break out.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Founder note -->
+<section class="reveal" style="max-width: 1700px; margin: 0 auto; padding: 4rem 2.5rem; border-top: 1px solid var(--line); display: grid; grid-template-columns: 1fr 1.5fr; gap: 5rem; align-items: start;" id="founder-note">
+  <div>
+    <div class="cs-section-num" style="font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.25em; color: var(--terracotta); margin-bottom: 0.5rem;">— FROM THE FOUNDER</div>
+    <h3 style="font-family: 'Inter', sans-serif; font-weight: 700; font-size: clamp(36px, 4vw, 56px); letter-spacing: -0.04em; line-height: 0.95; color: var(--ink);">A note on <span style="font-family: 'DM Serif Display', Georgia, serif; font-style: italic; font-weight: 400; color: var(--terracotta);">why</span> this exists.</h3>
+  </div>
+  <div style="font-family: 'DM Serif Display', Georgia, serif; font-style: italic; font-size: clamp(20px, 1.8vw, 26px); line-height: 1.5; color: var(--ink-soft);">
+    <p style="margin-bottom: 1.25rem;">I've spent <span style="color: var(--terracotta);">five years</span> in the trenches — editing video for viral apps, building e-commerce stores, running performance campaigns for health tourism brands. I've seen what works, what gets lost in big agencies, and what clients actually <em>need</em>.</p>
+    <p style="margin-bottom: 1.25rem;">Cennetta is the studio I wished I could hire when I was on the brand side. <span style="font-family: 'Inter', sans-serif; font-weight: 700; font-style: normal; background: var(--ink); color: var(--cream); padding: 1px 8px; border-radius: 4px;">Small.</span> <span style="font-family: 'Inter', sans-serif; font-weight: 700; font-style: normal; background: var(--ink); color: var(--cream); padding: 1px 8px; border-radius: 4px;">Direct.</span> <span style="font-family: 'Inter', sans-serif; font-weight: 700; font-style: normal; background: var(--ink); color: var(--cream); padding: 1px 8px; border-radius: 4px;">Honest.</span> Built around the work, not the billing model.</p>
+    <p style="font-family: 'JetBrains Mono', monospace; font-style: normal; font-size: 11px; letter-spacing: 0.2em; color: var(--mute); margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--line);">— FOUNDER, CENNETTA <span style="color: var(--terracotta);">×</span> İSTANBUL</p>
+  </div>
+</section>
+
+<section class="process reveal">
+  <div class="process-inner">
+    <div class="sh">
+      <div class="sh-num">— 01 / METHOD</div>
+      <div class="sh-title">How we <span class="italic">work</span></div>
+      <div class="sh-meta">
+        <div>FOUR STAGES</div>
+        <div>FROM <span class="red">BRIEF</span> TO <span class="red">LAUNCH</span></div>
+      </div>
+    </div>
+
+    <div class="process-steps">
+      <div class="process-step">
+        <div class="num">01</div>
+        <div>
+          <h4>Discovery</h4>
+          <p>We map your goals, audience, and challenges before we touch a tool.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="num">02</div>
+        <div>
+          <h4>Strategy</h4>
+          <p>Performance frameworks, creative concepts, and a clear campaign roadmap.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="num">03</div>
+        <div>
+          <h4>Production</h4>
+          <p>AI-native creative, motion, and copy — produced fast, iterated faster.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="num">04</div>
+        <div>
+          <h4>Scale</h4>
+          <p>Launch, optimize, scale. Weekly reports, monthly strategy reviews.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services reveal">
+  <div class="sh">
+    <div class="sh-num">— 02 / EXPERTISE</div>
+    <div class="sh-title">What we <span class="italic">do</span></div>
+    <div class="sh-meta">
+      <div>FULL-STACK</div>
+      <div>MEDIA STUDIO</div>
+    </div>
+  </div>
+
+  <div class="svc-grid">
+    <div class="svc-tile">
+      <div class="stl-top">
+        <span class="stl-num">/01</span>
+        <span class="stl-arr">↗</span>
+      </div>
+      <div>
+        <h3 class="stl-name">Performance <span class="italic">marketing</span></h3>
+        <p class="stl-desc">Meta Ads, audience targeting, campaign optimization. Growth that converts.</p>
+      </div>
+    </div>
+    <div class="svc-tile">
+      <div class="stl-top">
+        <span class="stl-num">/02</span>
+        <span class="stl-arr">↗</span>
+      </div>
+      <div>
+        <h3 class="stl-name">Creative <span class="italic">production</span></h3>
+        <p class="stl-desc">AI-native ad creative, photo direction, at-scale content across formats.</p>
+      </div>
+    </div>
+    <div class="svc-tile">
+      <div class="stl-top">
+        <span class="stl-num">/03</span>
+        <span class="stl-arr">↗</span>
+      </div>
+      <div>
+        <h3 class="stl-name">Brand <span class="italic">identity</span></h3>
+        <p class="stl-desc">Logo systems, visual language, full brand books — for ambitious ventures.</p>
+      </div>
+    </div>
+    <div class="svc-tile">
+      <div class="stl-top">
+        <span class="stl-num">/04</span>
+        <span class="stl-arr">↗</span>
+      </div>
+      <div>
+        <h3 class="stl-name">Social <span class="italic">media</span></h3>
+        <p class="stl-desc">Strategy, content calendars, end-to-end across Instagram, TikTok, beyond.</p>
+      </div>
+    </div>
+    <div class="svc-tile">
+      <div class="stl-top">
+        <span class="stl-num">/05</span>
+        <span class="stl-arr">↗</span>
+      </div>
+      <div>
+        <h3 class="stl-name">Video <span class="italic">+ motion</span></h3>
+        <p class="stl-desc">Cinematic brand films, social-first edits, motion design for digital.</p>
+      </div>
+    </div>
+    <div class="svc-tile">
+      <div class="stl-top">
+        <span class="stl-num">/06</span>
+        <span class="stl-arr">↗</span>
+      </div>
+      <div>
+        <h3 class="stl-name">Web <span class="italic">design</span></h3>
+        <p class="stl-desc">Conversion-focused sites, landing pages, full e-commerce builds.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tst reveal">
+  <div class="tst-cnt">
+    <div class="tst-eb">— CLIENT SAYS</div>
+    <p class="tst-quote">
+      Cennetta took our brand from <em>scattered to scalable</em> in six months. The campaigns hit. The creative is sharp. The team genuinely cares.
+    </p>
+    <div class="tst-meta">
+      <div class="tst-av">HG</div>
+      <div>
+        <div class="tst-name">Health in Globe Team</div>
+        <div class="tst-role">HEALTHCARE / AESTHETICS · İSTANBUL</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="ft">
+  <div class="ft-grid">
+    <div>
+      <div class="ft-brand">cennetta<span class="dot">.</span></div>
+      <div class="ft-tag">An independent media studio building brands, campaigns, and creative that performs.</div>
+    </div>
+    <div class="ft-col">
+      <h5>SITEMAP</h5>
+      <ul>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="reel.html">Reel</a></li>
+        <li><a href="studio.html">Studio</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h5>SOCIAL</h5>
+      <ul>
+        <li><a href="https://www.instagram.com/cennettamedya/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="#">Behance</a></li>
+        <li><a href="#">LinkedIn</a></li>
+        <li><a href="#">YouTube</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h5>CONTACT</h5>
+      <ul>
+        <li><a href="mailto:hello@cennetta.studio">hello@cennetta.studio</a></li>
+        <li>İSTANBUL, TR</li>
+      </ul>
+    </div>
+  </div>
+  <div class="ft-bot">
+    <div>© 2026 CENNETTA STUDIO <span class="red">×</span> ALL RIGHTS RESERVED</div>
+    <div>BUILT WITH <span class="red">●</span> IN İSTANBUL</div>
+  </div>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact — Cennetta Studio</title>
+<meta name="description" content="Get in touch with Cennetta Studio. New project inquiries, partnerships, and collaboration. Based in Istanbul, working everywhere.">
+<link rel="canonical" href="https://cennetta.studio/contact.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contact — Cennetta Studio">
+<meta property="og:description" content="Let's build something good. New project inquiries welcome.">
+<meta property="og:url" content="https://cennetta.studio/contact.html">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='40' fill='%23e35a3c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=DM+Serif+Display:ital@0;1&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+
+<style>
+.contact-wrap {
+  max-width: 1700px;
+  margin: 0 auto;
+  padding: 5rem 2.5rem 6rem;
+}
+
+.contact-hero {
+  margin-bottom: 5rem;
+}
+
+.contact-mega {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.05em;
+  line-height: 0.92;
+  font-size: 110px;
+  font-size: clamp(60px, 11vw, 160px);
+  color: var(--ink);
+  margin: 2rem 0 1rem;
+}
+.contact-mega .italic {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  color: var(--terracotta);
+}
+
+.contact-sub {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-style: italic;
+  font-size: 27px;
+  font-size: clamp(22px, 2.2vw, 32px);
+  color: var(--ink);
+  max-width: 760px;
+  line-height: 1.4;
+  margin-bottom: 3rem;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 5rem;
+  align-items: start;
+  padding-top: 4rem;
+  border-top: 1px solid var(--line);
+}
+
+/* Form */
+.contact-form { display: flex; flex-direction: column; gap: 1.5rem; }
+.form-eb {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.25em;
+  color: var(--terracotta);
+  margin-bottom: 1rem;
+}
+.form-row { display: flex; flex-direction: column; gap: 0.5rem; }
+.form-row label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  color: var(--mute);
+}
+.form-row input, .form-row textarea, .form-row select {
+  font-family: 'Inter', sans-serif;
+  font-size: 18px;
+  letter-spacing: -0.01em;
+  padding: 14px 0;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  outline: none;
+  transition: border-color 0.3s;
+  width: 100%;
+}
+.form-row textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+.form-row input:focus, .form-row textarea:focus, .form-row select:focus {
+  border-color: var(--terracotta);
+}
+.form-row input::placeholder, .form-row textarea::placeholder {
+  color: rgba(26,26,26,0.3);
+}
+.form-row-double {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+.form-submit {
+  margin-top: 2rem;
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: -0.02em;
+  padding: 20px 36px;
+  background: var(--ink);
+  color: var(--cream);
+  border: none;
+  border-radius: 100px;
+  cursor: pointer;
+  transition: all 0.3s;
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+.form-submit:hover { background: var(--terracotta); transform: translateY(-2px); }
+
+/* Right column - direct info */
+.contact-direct {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+.direct-block .lbl {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.25em;
+  color: var(--terracotta);
+  margin-bottom: 0.75rem;
+}
+.direct-block .main {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 27px;
+  font-size: clamp(22px, 2.4vw, 32px);
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  transition: color 0.3s;
+}
+.direct-block .main:hover { color: var(--terracotta); }
+.direct-block .main .italic {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+}
+.direct-block .sub {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-style: italic;
+  font-size: 17px;
+  color: var(--mute);
+  margin-top: 0.5rem;
+}
+
+.socials {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-top: 0.5rem;
+}
+.social-btn {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  padding: 10px 16px;
+  border: 1px solid var(--ink);
+  border-radius: 100px;
+  transition: all 0.3s;
+}
+.social-btn:hover { background: var(--terracotta); color: var(--cream); border-color: var(--terracotta); }
+
+/* FAQ */
+.faq {
+  background: var(--ink);
+  color: var(--cream);
+  padding: 5rem 2.5rem;
+}
+.faq-inner { max-width: 1700px; margin: 0 auto; }
+.faq .sh-title { color: var(--cream); }
+.faq .sh { border-color: rgba(240,235,224,0.15); }
+.faq .sh-meta { color: rgba(240,235,224,0.5); }
+.faq-list { display: flex; flex-direction: column; }
+.faq-item {
+  padding: 2rem 0;
+  border-bottom: 1px solid rgba(240,235,224,0.15);
+  cursor: pointer;
+}
+.faq-item:hover .faq-q { color: var(--terracotta); }
+.faq-q {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  font-size: clamp(20px, 2vw, 28px);
+  letter-spacing: -0.02em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  transition: color 0.3s;
+}
+.faq-q .arr {
+  font-family: 'DM Serif Display', serif;
+  font-style: italic;
+  font-size: 32px;
+  color: var(--terracotta);
+}
+.faq-a {
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-style: italic;
+  font-size: 17px;
+  color: rgba(240,235,224,0.75);
+  margin-top: 1rem;
+  max-width: 800px;
+  line-height: 1.5;
+}
+
+@media (max-width: 1024px) {
+  .contact-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .form-row-double { grid-template-columns: 1fr; gap: 1.5rem; }
+}
+@media (max-width: 720px) {
+  .contact-wrap { padding: 3rem 1.25rem 4rem; }
+  .faq { padding: 4rem 1.25rem; }
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="index.html" class="nav-brand"><span class="dot"></span>Cennetta</a>
+  <div class="nav-links">
+    <a href="work.html" data-nav="work">Work</a>
+    <a href="reel.html" data-nav="reel">Reel</a>
+    <a href="studio.html" data-nav="studio">Studio</a>
+    <a href="blog.html" data-nav="blog">Blog</a>
+    <a href="contact.html" data-nav="contact">Contact</a>
+  </div>
+  <div class="nav-right">
+    <a href="tr/contact.html" class="lang">TR</a>
+    <a href="contact.html" class="nav-cta"><span class="live"></span> Available 2026</a>
+  </div>
+</nav>
+
+<section class="contact-wrap">
+  <div class="contact-hero">
+    <div class="eyebrow">
+      <span class="dot"></span>
+      <span>GET IN TOUCH</span>
+      <span class="line"></span>
+      <span class="lbl">RESPONDING WITHIN 24H</span>
+    </div>
+    <h1 class="contact-mega">
+      Let's build<br>
+      <span class="italic">something</span> good.
+    </h1>
+    <p class="contact-sub">
+      Have a brand to launch, a campaign to fix, or just want to talk? Drop us a line — we read every message.
+    </p>
+  </div>
+
+  <div class="contact-grid">
+    <form class="contact-form" action="mailto:hello@cennetta.studio" method="post" enctype="text/plain">
+      <div class="form-eb">— PROJECT INQUIRY</div>
+      
+      <div class="form-row-double">
+        <div class="form-row">
+          <label for="name">YOUR NAME</label>
+          <input type="text" id="name" name="name" placeholder="John Doe" required>
+        </div>
+        <div class="form-row">
+          <label for="company">COMPANY / BRAND</label>
+          <input type="text" id="company" name="company" placeholder="Your brand">
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label for="email">EMAIL</label>
+        <input type="email" id="email" name="email" placeholder="you@brand.com" required>
+      </div>
+
+      <div class="form-row">
+        <label for="service">WHAT YOU NEED</label>
+        <select id="service" name="service">
+          <option>Performance Marketing</option>
+          <option>Creative Production</option>
+          <option>Brand Identity</option>
+          <option>Social Media</option>
+          <option>Video & Motion</option>
+          <option>Web Design</option>
+          <option>Other / Just want to talk</option>
+        </select>
+      </div>
+
+      <div class="form-row">
+        <label for="budget">BUDGET RANGE (OPTIONAL)</label>
+        <select id="budget" name="budget">
+          <option>Under $5k</option>
+          <option>$5k — $15k</option>
+          <option>$15k — $50k</option>
+          <option>$50k+</option>
+          <option>Let's discuss</option>
+        </select>
+      </div>
+
+      <div class="form-row">
+        <label for="message">TELL US ABOUT YOUR PROJECT</label>
+        <textarea id="message" name="message" placeholder="What are you working on? What's the goal? Anything we should know?" required></textarea>
+      </div>
+
+      <button type="submit" class="form-submit">
+        Send message <span>↗</span>
+      </button>
+    </form>
+
+    <aside class="contact-direct">
+      <div class="direct-block">
+        <div class="lbl">— EMAIL</div>
+        <a href="mailto:hello@cennetta.studio" class="main">
+          hello<span class="italic">@</span>cennetta.studio
+        </a>
+        <div class="sub">For new project inquiries</div>
+      </div>
+
+      <div class="direct-block">
+        <div class="lbl">— OFFICE</div>
+        <div class="main">
+          İstanbul, <span class="italic">Türkiye</span>
+        </div>
+        <div class="sub">Working remotely worldwide</div>
+      </div>
+
+      <div class="direct-block">
+        <div class="lbl">— HOURS</div>
+        <div class="main">
+          Mon — Fri, <span class="italic">09:00 — 19:00</span>
+        </div>
+        <div class="sub">İstanbul Time (GMT+3)</div>
+      </div>
+
+      <div class="direct-block">
+        <div class="lbl">— FOLLOW</div>
+        <div class="socials">
+          <a href="#" class="social-btn">INSTAGRAM</a>
+          <a href="#" class="social-btn">BEHANCE</a>
+          <a href="#" class="social-btn">LINKEDIN</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="faq reveal">
+  <div class="faq-inner">
+    <div class="sh">
+      <div class="sh-num">— FAQ</div>
+      <div class="sh-title">Common <span class="italic">questions</span></div>
+      <div class="sh-meta">
+        <div>WHAT TO EXPECT</div>
+        <div>BEFORE WE START</div>
+      </div>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q">How quickly do you respond? <span class="arr">+</span></div>
+        <div class="faq-a">Usually within 24 hours, often the same day. If it's been longer, check your spam folder or follow up via DM.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Do you take on smaller projects? <span class="arr">+</span></div>
+        <div class="faq-a">Yes — if the fit is right. We've worked with brands at every stage, from launch to scale. Drop us a line and we'll be honest about whether we're the best fit.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What's your typical engagement length? <span class="arr">+</span></div>
+        <div class="faq-a">Project-based work runs 4–12 weeks. Retainer relationships start at 3 months. Always with clear deliverables, weekly check-ins, and no long-term lock-ins.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Do you work outside Turkey? <span class="arr">+</span></div>
+        <div class="faq-a">Yes — half our clients are international. We're set up for remote collaboration across time zones, with regular video calls and Slack channels.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Can I see more of your work? <span class="arr">+</span></div>
+        <div class="faq-a">Of course — visit our <a href="work.html" style="color: var(--terracotta); text-decoration: underline;">Work</a> and <a href="reel.html" style="color: var(--terracotta); text-decoration: underline;">Reel</a> pages. For NDA-protected projects, we can share examples on request.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="ft">
+  <div class="ft-grid">
+    <div>
+      <div class="ft-brand">cennetta<span class="dot">.</span></div>
+      <div class="ft-tag">An independent media studio building brands, campaigns, and creative that performs.</div>
+    </div>
+    <div class="ft-col">
+      <h5>SITEMAP</h5>
+      <ul>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="reel.html">Reel</a></li>
+        <li><a href="studio.html">Studio</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h5>SOCIAL</h5>
+      <ul>
+        <li><a href="https://www.instagram.com/cennettamedya/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="#">Behance</a></li>
+        <li><a href="#">LinkedIn</a></li>
+        <li><a href="#">YouTube</a></li>
+      </ul>
+    </div>
+    <div class="ft-col">
+      <h5>CONTACT</h5>
+      <ul>
+        <li><a href="mailto:hello@cennetta.studio">hello@cennetta.studio</a></li>
+        <li>İSTANBUL, TR</li>
+      </ul>
+    </div>
+  </div>
+  <div class="ft-bot">
+    <div>© 2026 CENNETTA STUDIO <span class="red">×</span> ALL RIGHTS RESERVED</div>
+    <div>BUILT WITH <span class="red">●</span> IN İSTANBUL</div>
+  </div>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+# Cennetta Studio - robots.txt
+# https://cennetta.studio
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://cennetta.studio/sitemap.xml
+
+# Block crawling of private/dev assets if any
+Disallow: /assets/temp/
+Disallow: /*.json$
+
+# Allow common image and video crawlers
+User-agent: Googlebot-Image
+Allow: /media/
+
+User-agent: Googlebot-Video
+Allow: /media/
