@@ -1,16 +1,16 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CRM'de Lead Source Takibi Neden Kritik | Cennetta Blog</title>
-<meta name="description" content="CRM'de lead source takibi neden kritik: UTM hijyeni, kanal bazlı dönüşüm farkları, yanlış atıfın bütçe kararlarını nasıl bozduğu ve temiz raporlama kurulumu.">
+<title>Why Lead Source Tracking in Your CRM Is Critical | Cennetta Blog</title>
+<meta name="description" content="Why lead source tracking in your CRM is critical: UTM hygiene, channel-based conversion differences, how misattribution distorts budget decisions, and clean reporting setup.">
 <link rel="canonical" href="https://cennetta.studio/blog/crm-lead-source-takibi.html">
 <link rel="alternate" hreflang="tr" href="https://cennetta.studio/tr/blog/crm-lead-source-takibi.html">
 <link rel="alternate" hreflang="x-default" href="https://cennetta.studio/blog/crm-lead-source-takibi.html">
 <meta property="og:type" content="article">
-<meta property="og:title" content="CRM'de Lead Source Takibi Neden Kritik">
-<meta property="og:description" content="Kaynak verisi kaybolunca ne olur, UTM hijyeni, kanal bazlı dönüşüm farkları ve temiz raporlama kurulumu üzerine pratik bir rehber.">
+<meta property="og:title" content="Why Lead Source Tracking in Your CRM Is Critical">
+<meta property="og:description" content="What happens when source data gets lost, UTM hygiene, channel-based conversion differences, and setting up clean reporting.">
 <meta property="og:url" content="https://cennetta.studio/blog/crm-lead-source-takibi.html">
 <meta property="og:image" content="https://cennetta.studio/media/og-image.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -103,71 +103,71 @@
     <span class="line"></span>
     <span class="lbl">BLOG · HEALTHCARE MARKETING</span>
   </div>
-  <h1 class="blog-title">CRM'de <span class="italic">lead source takibi</span> neden kritik</h1>
+  <h1 class="blog-title">Why <span class="italic">lead source tracking</span> in your CRM is critical</h1>
   <div class="blog-meta">
-    <div>Yayın tarihi: 6 Temmuz 2026</div>
-    <div>Yazar: Cennetta Studio</div>
-    <div>Uzunluk: 900 kelime</div>
+    <div>Published: July 6, 2026</div>
+    <div>Author: Cennetta Studio</div>
+    <div>Length: 900 words</div>
   </div>
 </section>
 
 <section class="blog-body">
-  <p>Sağlık turizmi ve klinik markalarında pazarlama bütçesinin doğru dağıtılması, CRM'deki lead source verisinin ne kadar temiz olduğuna bağlıdır. Kaynak bilgisi kaybolduğunda ya da yanlış kaydedildiğinde, en iyi kampanya bile "kötü performans" gösteriyormuş gibi görünebilir. Bu yazıda, source takibinin neden kritik olduğunu ve nasıl kurulması gerektiğini pratik örneklerle anlatıyoruz.</p>
+  <p>For healthcare tourism and clinic brands, allocating marketing budget correctly depends on how clean the lead source data in your CRM actually is. When source information gets lost or logged incorrectly, even the best-performing campaign can look like it's "underperforming." In this piece, we explain why source tracking is critical and how to set it up, with practical examples.</p>
 
-  <h2>Source verisi kaybolunca ne olur</h2>
-  <p>Bir hasta Meta reklamından geliyor, WhatsApp'tan yazıyor, sonra resepsiyon telefonla arıyor ve CRM'e "telefon-genel" olarak kaydediliyor. Bu noktada reklamın ürettiği gerçek değer sistemden siliniyor. Defalarca şunu gördük: kaynağı net olmayan lead'lerin oranı <strong>%30'u geçtiğinde</strong>, pazarlama ekibi hangi kanalın işe yaradığını tahminle yönetmeye başlıyor. Sonuç, iyi çalışan bir kampanyanın bütçesinin kesilmesi ya da kötü çalışan bir kampanyanın büyütülmesi olabiliyor.</p>
-  <p>Bu kayıp genellikle tek bir noktada değil, süreç boyunca birikerek oluşur: reklamdan gelen tıklama, landing page'de kaybolur; landing page'den gelen form, CRM'e "web sitesi" diye genel bir etiketle düşer; resepsiyon telefonla teyit ettiğinde ise kaynak alanı boş bırakılır ya da "referans" yazılır. Bir klinik zincirinde yaptığımız denetimde, lead'lerin dörtte birinin kaynağı CRM'de ya boş ya da yanlış kategorize edilmişti - bu da aylık raporların pazarlama ekibiyle finans ekibi arasında sürekli tartışma konusu olmasına yol açıyordu.</p>
+  <h2>What happens when source data gets lost</h2>
+  <p>A patient comes from a Meta ad, messages on WhatsApp, then calls the front desk, and gets logged in the CRM as "phone-general." At that point, the real value the ad generated disappears from the system. We've seen this repeatedly: once the share of leads with unclear source <strong>passes 30%</strong>, the marketing team starts managing which channel works by guesswork. The result can be a well-performing campaign getting its budget cut, or a poorly-performing one getting scaled up.</p>
+  <p>This loss usually doesn't happen at a single point — it accumulates across the process: a click from an ad gets lost on the landing page; a form submission from the landing page lands in the CRM under a generic "website" tag; when the front desk confirms by phone, the source field is left blank or written as "referral." In an audit we ran for a clinic chain, a quarter of all leads had a source that was either blank or miscategorized in the CRM — which turned monthly reports into a recurring argument between marketing and finance.</p>
 
-  <h2>UTM ve entegrasyon hijyeni</h2>
-  <p>Kaynak verisinin güvenilir olması için üç kural şart:</p>
+  <h2>UTM and integration hygiene</h2>
+  <p>For source data to be reliable, three rules are essential:</p>
   <ul>
-    <li>her reklam linkine (Meta, Google, e-posta) tutarlı bir UTM şablonu uygulamak (kaynak, kanal, kampanya adı, reklam seti)</li>
-    <li>landing page ile CRM formu arasında UTM parametrelerinin kaybolmadan taşındığını (hidden field) doğrulamak</li>
-    <li>WhatsApp ve Instagram DM gibi doğrudan mesajlaşma kanallarında, biyografiye ya da linke özel kısa link (ör. bit.ly/klinik-ig) kullanarak kaynağı ayırt etmek</li>
-    <li>yeni bir kampanya ya da entegrasyon eklendiğinde, ilk 48 saatte CRM'e gerçekten doğru UTM ile düştüğünü manuel olarak test etmek</li>
+    <li>apply a consistent UTM template (source, channel, campaign name, ad set) to every ad link (Meta, Google, email)</li>
+    <li>verify that UTM parameters pass from the landing page to the CRM form without being dropped (hidden field)</li>
+    <li>for direct messaging channels like WhatsApp and Instagram DM, use a dedicated short link (e.g. bit.ly/clinic-ig) on the bio or link to distinguish the source</li>
+    <li>whenever a new campaign or integration is added, manually test within the first 48 hours that it actually lands in the CRM with the correct UTM</li>
   </ul>
-  <p>Bu hijyen kurulmadan yapılan entegrasyonlarda, CRM'e "direct" ya da "organik" olarak düşen lead'lerin büyük kısmının aslında ücretli reklamdan geldiğini fark ediyoruz. Özellikle CRM ile form aracı arasında üçüncü bir otomasyon katmanı (Zapier, Make gibi) kullanıldığında, bu katmanın UTM parametrelerini sessizce düşürüp düşürmediği düzenli olarak kontrol edilmeli.</p>
+  <p>Without this hygiene in place, we consistently find that most leads landing in the CRM as "direct" or "organic" actually came from a paid ad. This is especially important when a third-party automation layer (like Zapier or Make) sits between the CRM and the form tool — check regularly whether that layer is silently dropping UTM parameters.</p>
 
-  <h2>Kanal bazlı dönüşüm farkları: WhatsApp vs Instagram DM</h2>
-  <p>Bir klinik projesinde, aynı kampanyadan gelen kullanıcıları iki gruba ayırdık: WhatsApp'a yönlendirilenler ve Instagram DM'e yönlendirilenler. WhatsApp üzerinden gelenlerin randevuya dönüşüm oranı, Instagram DM'e göre belirgin şekilde yüksek çıktı; çünkü WhatsApp'ta konuşma daha hızlı telefon görüşmesine ya da randevuya taşınabiliyor, DM'de ise yanıt süresi ve platform bildirimleri nedeniyle iletişim daha çok kesintiye uğruyor. Bu fark, kaynak takibi doğru yapılmadan asla görünmezdi; her iki kanal da CRM'de "sosyal medya" diye tek bir kalemde toplanıyor olsaydı, hangi kanala daha çok bütçe ayrılması gerektiği tamamen kör bir kararla verilirdi.</p>
-  <div class="highlight">Kanal ayrımı yapıldıktan sonra bütçenin bir kısmını Instagram DM'den WhatsApp'a yönlendiren kampanyalara kaydırdık; toplam randevu sayısı aynı bütçeyle %15 arttı.</div>
+  <h2>Channel-based conversion differences: WhatsApp vs. Instagram DM</h2>
+  <p>In one clinic project, we split users coming from the same campaign into two groups: those routed to WhatsApp and those routed to Instagram DM. The WhatsApp group converted to appointments at a noticeably higher rate than the Instagram DM group — because on WhatsApp, the conversation moves faster into a phone call or appointment, while on DM, response times and platform notifications interrupt communication more often. This difference would never have been visible without proper source tracking; if both channels had been lumped together in the CRM as "social media," the decision about which channel deserved more budget would have been made completely blind.</p>
+  <div class="highlight">After separating the channels, we shifted part of the budget from Instagram DM campaigns to WhatsApp ones; total appointments rose 15% on the same budget.</div>
 
-  <h2>Yanlış atıfın bütçe kararlarını nasıl bozduğu</h2>
-  <p>CRM'de kaynak verisi bozuk olduğunda, pazarlama bütçesi genellikle "en çok lead getiren" kanala akar; ama bu her zaman "en çok hasta getiren" kanal değildir. Örneğin bir kampanya çok sayıda ucuz ama düşük niyetli lead üretirken, başka bir kampanya daha az ama daha nitelikli lead üretebilir. Kaynak ve sonuç (randevu, işlem) birbirine doğru bağlanmadığında, ekipler yanlışlıkla ucuz-hacimli kanala daha fazla bütçe ayırır ve gerçek büyüme kanalını fark edemez. Bu, sağlık turizmi gibi <em>yüksek işlem değeri</em> olan sektörlerde, aylık bazda önemli miktarda kaybedilen gelir anlamına gelebilir.</p>
-  <p>Bir vaka örneğinde, bir klinik iki kampanya yürütüyordu: biri düşük CPA ile çok sayıda form üretiyor, diğeri daha yüksek CPA ile daha az ama işlem oranı yüksek lead üretiyordu. Kaynak takibi olmadan bakıldığında ilk kampanya "daha verimli" görünüyordu ve bütçenin büyük kısmı oraya kaydırılmıştı. Kapalı döngü raporlama kurulduğunda gerçek tablo ortaya çıktı: ikinci kampanyanın gerçek hasta başına maliyeti, birincisinden %60 daha düşüktü. Bütçe yeniden dağıtıldığında, toplam işlem sayısı aynı harcamayla arttı.</p>
+  <h2>How misattribution distorts budget decisions</h2>
+  <p>When source data in the CRM is broken, marketing budget usually flows toward the channel that produces "the most leads" — but that isn't always the channel that produces "the most patients." One campaign might generate a lot of cheap, low-intent leads, while another produces fewer but far more qualified ones. When source and outcome (appointment, procedure) aren't correctly linked, teams mistakenly pour more budget into the cheap, high-volume channel and miss the real growth channel. In sectors with <em>high transaction value</em> like healthcare tourism, this can mean losing a significant amount of revenue every month.</p>
+  <p>In one case, a clinic ran two campaigns: one with a low CPA producing a lot of form fills, the other with a higher CPA but a much higher procedure rate. Without source tracking, the first campaign looked "more efficient" and most of the budget had been shifted there. Once closed-loop reporting was set up, the real picture emerged: the second campaign's true cost per patient was 60% lower than the first's. Once budget was reallocated, total procedures increased on the same spend.</p>
 
-  <h3>Temiz raporlama kurulumu</h3>
-  <p>Güvenilir bir raporlama için önerdiğimiz minimum yapı:</p>
+  <h3>Setting up clean reporting</h3>
+  <p>The minimum structure we recommend for reliable reporting:</p>
   <ul>
-    <li>her lead için kaynak, kanal ve kampanya adı zorunlu alan olmalı</li>
-    <li>randevu ve işlem tamamlanma verisi, ilk kaynağa geri bağlanabilmeli (kapalı döngü raporlama)</li>
-    <li>haftalık bazda kaynak kırılımlı bir dönüşüm tablosu (lead → randevu → işlem) takip edilmeli</li>
-    <li>CRM'deki kaynak alanlarının tanımı (ör. "Meta - Lead Form" ile "Meta - WhatsApp" farkı) tüm ekip için tek bir sözlükte standartlaştırılmalı</li>
+    <li>source, channel, and campaign name should be required fields for every lead</li>
+    <li>appointment and procedure completion data should link back to the original source (closed-loop reporting)</li>
+    <li>a weekly conversion table broken down by source (lead → appointment → procedure) should be tracked</li>
+    <li>the definitions of CRM source fields (e.g. the difference between "Meta - Lead Form" and "Meta - WhatsApp") should be standardized in a single glossary for the whole team</li>
   </ul>
-  <p>Bu yapı kurulduğunda, hangi kanalın gerçekten hasta ya da müşteri ürettiği, hangi kanalın sadece hacim ürettiği netleşir ve bütçe kararları veriye dayanır hale gelir. Kurulumun en kırılgan noktası genellikle ekip disiplinidir: resepsiyon ya da satış temsilcisi kaynağı elle giriyorsa, alan zorunlu hale getirilmeli ve mümkün olduğunca otomatik doldurulmalıdır - insana bağlı veri girişi, zamanla mutlaka bozulur.</p>
+  <p>Once this structure is in place, it becomes clear which channel actually produces patients or customers and which one just produces volume — and budget decisions become data-driven. The most fragile point in this setup is usually team discipline: if front desk or sales staff enter the source manually, the field should be made mandatory and auto-filled wherever possible — manual data entry always degrades over time.</p>
 
-  <h2>Sonuç</h2>
-  <p>CRM'de lead source takibi, sadece bir raporlama detayı değil; bütçe kararlarının doğruluğunu belirleyen temel bir katmandır. UTM hijyeni, kanal bazlı ayrım ve kapalı döngü raporlama kurulmadan yapılan pazarlama yatırımı, <strong>hangi kanalın gerçekten işe yaradığını</strong> asla net göstermez.</p>
+  <h2>Conclusion</h2>
+  <p>Lead source tracking in your CRM isn't just a reporting detail — it's the foundational layer that determines whether budget decisions are accurate. Marketing investment made without UTM hygiene, channel-level separation, and closed-loop reporting will never clearly show <strong>which channel is actually working</strong>.</p>
 </section>
 
 <footer class="ft">
   <div class="ft-grid">
     <div>
       <div class="ft-brand">cennetta<span class="dot">.</span></div>
-      <div class="ft-tag">Markalar, kampanyalar ve performans getiren içerikler üreten bağımsız bir medya stüdyosu. İstanbul merkezli, her yerde çalışıyoruz.</div>
+      <div class="ft-tag">An independent media studio building brands, campaigns, and creative that performs. Based in İstanbul, working everywhere.</div>
     </div>
     <div class="ft-col">
-      <h5>SİTE HARİTASI</h5>
+      <h5>SITEMAP</h5>
       <ul>
-        <li><a href="../work.html">İşler</a></li>
+        <li><a href="../work.html">Work</a></li>
         <li><a href="../reel.html">Reel</a></li>
-        <li><a href="../studio.html">Stüdyo</a></li>
+        <li><a href="../studio.html">Studio</a></li>
         <li><a href="../blog.html">Blog</a></li>
-        <li><a href="../contact.html">İletişim</a></li>
+        <li><a href="../contact.html">Contact</a></li>
       </ul>
     </div>
     <div class="ft-col">
-      <h5>SOSYAL</h5>
+      <h5>SOCIAL</h5>
       <ul>
         <li><a href="https://www.instagram.com/cennettamedya/" target="_blank" rel="noopener">Instagram</a></li>
         <li><a href="#">Behance</a></li>
@@ -176,7 +176,7 @@
       </ul>
     </div>
     <div class="ft-col">
-      <h5>İLETİŞİM</h5>
+      <h5>CONTACT</h5>
       <ul>
         <li><a href="mailto:hello@cennetta.studio">hello@cennetta.studio</a></li>
         <li>İSTANBUL, TR</li>
@@ -185,7 +185,7 @@
   </div>
   <div class="ft-bot">
     <div>© 2026 CENNETTA STUDIO <span class="red">×</span> ALL RIGHTS RESERVED</div>
-    <div>İSTANBUL'DA <span class="red">●</span> İLE YAPILDI</div>
+    <div>BUILT WITH <span class="red">●</span> IN İSTANBUL</div>
   </div>
 </footer>
 
