@@ -65,8 +65,8 @@
 /* HERO — asymmetric editorial */
 .hero {
   position: relative;
-  padding: 5rem 2.5rem 4rem;
-  max-width: 1700px;
+  padding: 5rem 2.5rem 5rem;
+  max-width: 1900px;
   margin: 0 auto;
   overflow: hidden;
 }
@@ -92,11 +92,12 @@
   position: relative;
   z-index: 1;
   display: grid;
-  grid-template-columns: 1.4fr 0.9fr;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.9fr);
   gap: 3.5rem;
   align-items: center;
-  margin-bottom: 2rem;
+  margin-bottom: 2.5rem;
 }
+.hero-top > div:first-child { min-width: 0; }
 .hero-mega {
   font-family: 'Inter', sans-serif;
   font-weight: 700;
@@ -158,6 +159,7 @@
   display: flex;
   flex-direction: column;
   gap: 1.25rem;
+  min-width: 0;
 }
 .hero-reel-frame {
   position: relative;
@@ -167,6 +169,7 @@
   background: var(--ink);
   box-shadow: 0 30px 80px rgba(26,26,26,0.28);
   max-height: 560px;
+  max-width: 340px;
   margin: 0 auto;
   width: 100%;
 }
@@ -350,7 +353,7 @@
    ============================================ */
 .reel-teaser {
   padding: 6rem 2.5rem;
-  max-width: 1700px;
+  max-width: 1900px;
   margin: 0 auto;
   position: relative;
 }
