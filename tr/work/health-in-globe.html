@@ -304,6 +304,32 @@
   .cs-results-grid { grid-template-columns: 1fr; }
 }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Ana Sayfa",
+      "item": "https://cennetta.studio/tr/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "İşler",
+      "item": "https://cennetta.studio/tr/work.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Health in Globe",
+      "item": "https://cennetta.studio/tr/work/health-in-globe.html"
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -323,7 +349,7 @@
 </nav>
 
 <div class="cs-back">
-  <a href="../work.html">← Back to all work</a>
+  <a href="../index.html">Ana Sayfa</a> <span style="opacity:0.5; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--mute);">/</span> <a href="../work.html">İşler</a> <span style="opacity:0.5; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--mute);">/</span> <span style="font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-soft);">Health in Globe</span>
 </div>
 
 <section class="cs-hero">
@@ -362,7 +388,7 @@
 </section>
 
 <div class="cs-hero-img">
-  <img src="../../media/globe.webp" alt="Health in Globe campaign preview">
+  <img src="../../media/globe.webp" alt="Health in Globe campaign preview" width="1600" height="900">
 </div>
 
 <section class="cs-block reveal">
@@ -395,7 +421,7 @@
 
 <section class="cs-gallery reveal">
   <div class="cs-gallery-grid">
-    <img src="../../media/patient-journey.webp" alt="Health in Globe — Patient Journey process design" class="full">
+    <img src="../../media/patient-journey.webp" alt="Health in Globe — Patient Journey process design" class="full" width="3200" height="1800">
     <video autoplay loop muted playsinline preload="none" poster="../../media/dr-fikret-beyaz_poster.webp" style="aspect-ratio:9/16;">
       <source src="../../media/dr-fikret-beyaz.mp4" type="video/mp4">
     </video>
