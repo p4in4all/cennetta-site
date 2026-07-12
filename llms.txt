@@ -1,0 +1,34 @@
+# Cennetta
+
+> Cennetta is an independent media studio based in Istanbul, founded in 2024. We produce performance-driven creative work — campaign films, brand video, motion design, and Meta Ads creative — for healthcare, aesthetics, and lifestyle brands, with 200+ campaigns launched across 4+ markets.
+
+Cennetta works directly with clients (no account layers), combining creative production with performance-marketing thinking so that video and campaign assets are built to convert, not just look good.
+
+## Services
+- Performance marketing creative (Meta Ads, video ad variants)
+- Motion design and brand video
+- Editorial / documentary content production
+- Brand identity and campaign strategy
+
+## Industries
+Healthcare and aesthetic surgery, dental, fitness, fashion/lifestyle, e-commerce.
+
+## Key pages
+- [Home](https://cennetta.studio/): Studio overview, showreel, featured work
+- [Work](https://cennetta.studio/work.html): Case study index
+- [Reel](https://cennetta.studio/reel.html): Video showcase
+- [Studio](https://cennetta.studio/studio.html): About, process, philosophy
+- [Blog](https://cennetta.studio/blog.html): Insights on performance marketing and content strategy
+- [Contact](https://cennetta.studio/contact.html): New project inquiries
+
+## Case studies
+- [Health in Globe](https://cennetta.studio/work/health-in-globe.html): Meta Ads campaign and multi-market creative for an aesthetic surgery brand
+- [Doruklara × Fenerbahçe](https://cennetta.studio/work/doruklara.html): Licensed merchandise e-commerce launch
+- [Yıldırım Mayruk](https://cennetta.studio/work/mayruk.html): Fragrance brand campaign
+- [Tattoo Chronicles](https://cennetta.studio/work/tattoo.html): Editorial documentary series
+
+## Language
+Content is available in English (default, root paths) and Turkish (`/tr/` prefix), with reciprocal hreflang annotations between equivalent pages.
+
+## Contact
+hello@cennetta.studio · Istanbul, Turkey
